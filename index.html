@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta Exclusiva para Olga - Liencres</title>
+    <!-- Fuentes Elegantes -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Iconos -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.0/umd/lucide.min.js"></script>
+    <style>
+        :root {
+            --fucsia: #dd116f;
+            --crema: #fdfaf6;
+            --texto: #2d2d2d;
+            --blanco: #ffffff;
+            --gris-suave: #f4f4f4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--blanco);
+            color: var(--texto);
+            line-height: 1.6;
+        }
+
+        /* Utilidades */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background-color: var(--fucsia);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(221, 17, 111, 0.2);
+            filter: brightness(1.1);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        /* Header / Logo */
+        header {
+            padding: 20px 0;
+            position: absolute;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .logo-placeholder {
+            height: 60px;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .hero-details {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        /* Mapa Competitivo */
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin-top: 40px;
+            background: var(--crema);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+        }
+
+        th, td {
+            padding: 20px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        th {
+            color: var(--fucsia);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+
+        .highlight-row {
+            background-color: #fff;
+            font-weight: 600;
+        }
+
+        /* Roadmap de Venta */
+        .roadmap-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-top: 50px;
+            position: relative;
+        }
+
+        .step {
+            text-align: center;
+            padding: 30px 20px;
+            background: var(--gris-suave);
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .step:hover {
+            background: var(--fucsia);
+            color: white;
+        }
+
+        .step i {
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .step-num {
+            font-size: 0.8rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            display: block;
+            opacity: 0.6;
+        }
+
+        /* Marketing Invisible */
+        .marketing-invisible {
+            background-color: var(--crema);
+        }
+
+        .info-cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            border-left: 5px solid var(--fucsia);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--fucsia);
+        }
+
+        /* Calculadora Paco */
+        .calculadora-box {
+            background: var(--texto);
+            color: white;
+            padding: 50px;
+            border-radius: 30px;
+            max-width: 800px;
+            margin: 40px auto;
+        }
+
+        .calc-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid #444;
+        }
+
+        .calc-total {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid var(--fucsia);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--fucsia);
+        }
+
+        /* Formulario */
+        .contact-section {
+            background: var(--gris-suave);
+            text-align: center;
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 40px auto 0;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-top: 5px;
+        }
+
+        .footer-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--fucsia);
+            border: 2px solid var(--fucsia);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .info-cards { grid-template-columns: 1fr; }
+            .hero-content h1 { font-size: 2.5rem; }
+            .calculadora-box { padding: 25px; }
+            .footer-buttons { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo-placeholder">
+                <!-- Logotipo corporativo -->
+                <img src="LOGO.png" alt="Inmobiliaria Barrio" style="max-height: 50px;" onerror="this.src='https://via.placeholder.com/200x50?text=BARRIO+INMOBILIARIA'">
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Olga, así vamos a vender tu casa por encima del precio de mercado.</h1>
+                <p class="hero-details">Reigadas 7, Liencres | 83m² | 2 Hab | 2 Baños | Estado Impecable</p>
+                <a href="#contacto" class="btn">Comenzar el Plan de Venta</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa Competitivo -->
+    <section class="section-padding">
+        <div class="container">
+            <h2>Mapa de Competencia Directa</h2>
+            <p style="text-align: center;">Análisis de mercado actual en Liencres para viviendas similares.</p>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Propiedad</th>
+                            <th>Precio</th>
+                            <th>m²</th>
+                            <th>Estado</th>
+                            <th>Ascensor</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Calle Principal, Liencres</td>
+                            <td>215.000€</td>
+                            <td>80m²</td>
+                            <td>Reformado</td>
+                            <td>Sí</td>
+                        </tr>
+                        <tr class="highlight-row">
+                            <td>Tu Casa: Reigadas 7 (Objetivo)</td>
+                            <td>225.000€</td>
+                            <td>83m²</td>
+                            <td>Sin Necesidad Reforma</td>
+                            <td>Sí</td>
+                        </tr>
+                        <tr>
+                            <td>Urbanización Costa</td>
+                            <td>240.000€</td>
+                            <td>90m²</td>
+                            <td>A estrenar</td>
+                            <td>Sí</td>
+                        </tr>
+                        <tr>
+                            <td>Zona Barrio Nuevo</td>
+                            <td>195.000€</td>
+                            <td>78m²</td>
+                            <td>A reformar</td>
+                            <td>No</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap de Venta -->
+    <section class="section-padding" style="background: white;">
+        <div class="container">
+            <h2>Tu Hoja de Ruta hacia el Éxito</h2>
+            <div class="roadmap-grid">
+                <div class="step">
+                    <span class="step-num">PASO 01</span>
+                    <i data-lucide="line-chart" size="32" color="#dd116f"></i>
+                    <h4>Valoración</h4>
+                    <p>Ajuste de precio dinámico basado en datos reales.</p>
+                </div>
+                <div class="step">
+                    <span class="step-num">PASO 02</span>
+                    <i data-lucide="file-text" size="32" color="#dd116f"></i>
+                    <h4>Papeleo</h4>
+                    <p>Gestión de herencias, certificados y legalidad total.</p>
+                </div>
+                <div class="step">
+                    <span class="step-num">PASO 03</span>
+                    <i data-lucide="camera" size="32" color="#dd116f"></i>
+                    <h4>Marketing Premium</h4>
+                    <p>Reportaje audiovisual y Home Staging virtual.</p>
+                </div>
+                <div class="step">
+                    <span class="step-num">PASO 04</span>
+                    <i data-lucide="rocket" size="32" color="#dd116f"></i>
+                    <h4>Lanzamiento</h4>
+                    <p>Exposición máxima en Red Afilia y portales VIP.</p>
+                </div>
+                <div class="step">
+                    <span class="step-num">PASO 05</span>
+                    <i data-lucide="key" size="32" color="#dd116f"></i>
+                    <h4>Cierre</h4>
+                    <p>Negociación final y entrega de llaves sin estrés.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marketing Invisible -->
+    <section class="section-padding marketing-invisible">
+        <div class="container">
+            <h2>Nuestro Marketing "Invisible"</h2>
+            <p style="text-align: center;">Lo que ocurre detrás de escena para asegurar el mejor comprador.</p>
+            <div class="info-cards">
+                <div class="card">
+                    <h3>Poder de la Red Afilia</h3>
+                    <p>Tu vivienda no solo la vende Inmobiliaria Barrio; la ofrecen más de 100 agencias colaboradoras en Cantabria de forma simultánea, multiplicando por 10 las posibilidades de venta rápida.</p>
+                </div>
+                <div class="card">
+                    <h3>Filtro de Solvencia</h3>
+                    <p>No perdemos el tiempo con "turistas inmobiliarios". Solo permitimos visitas de compradores con estudio financiero aprobado o capacidad de compra inmediata demostrada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculadora Paco -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 style="margin-bottom: 10px;">Calculadora de Beneficio Neto</h2>
+            <p style="text-align: center; margin-bottom: 40px;">Transparencia desde el primer día: ¿Cuánto te llevas realmente?</p>
+            <div class="calculadora-box">
+                <div class="calc-row">
+                    <span>Precio de Venta Estimado</span>
+                    <span>225.000 €</span>
+                </div>
+                <div class="calc-row">
+                    <span>Impuestos (Plusvalía / IRPF Est.)</span>
+                    <span>- 5.200 €</span>
+                </div>
+                <div class="calc-row">
+                    <span>Honorarios Profesionales & Marketing</span>
+                    <span>- 6.750 €</span>
+                </div>
+                <div class="calc-row">
+                    <span>Gastos Notaría / Gestoría</span>
+                    <span>- 950 €</span>
+                </div>
+                <div class="calc-total">
+                    <span>Beneficio Neto para Olga</span>
+                    <span>212.100 €</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section id="contacto" class="section-padding contact-section">
+        <div class="container">
+            <h2>¿Damos el siguiente paso, Olga?</h2>
+            <p>Estoy a un clic de distancia para resolver cualquier duda y empezar a trabajar.</p>
+            <div class="form-container">
+                <form id="leadForm">
+                    <div class="form-group">
+                        <label>Tu Teléfono</label>
+                        <input type="tel" placeholder="Ej: 600 000 000" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Mensaje (Opcional)</label>
+                        <textarea rows="4" placeholder="¿Cuándo prefieres que te llame?"></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Enviar Solicitud de Contacto</button>
+                </form>
+            </div>
+            <div class="footer-buttons">
+                <a href="dossier_BARRIO_digital.pdf" target="_blank" class="btn btn-secondary">
+                    <i data-lucide="file-text" size="18" style="vertical-align: middle; margin-right: 8px;"></i>
+                    Dossier de nuestra inmobiliaria
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 40px 0; text-align: center; font-size: 0.9rem; color: #888; background: #fff;">
+        <div class="container">
+            <p>&copy; 2024 Inmobiliaria Barrio - 25 años de confianza en Cantabria.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Inicializar iconos
+        lucide.createIcons();
+
+        // Manejo simple de formulario
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const message = document.createElement('div');
+            message.style.padding = '20px';
+            message.style.marginTop = '20px';
+            message.style.backgroundColor = '#d1f7d1';
+            message.style.color = '#1b5e20';
+            message.style.borderRadius = '8px';
+            message.innerText = '¡Gracias Olga! Me pondré en contacto contigo de inmediato.';
+            this.appendChild(message);
+            this.querySelector('button').disabled = true;
+        });
+    </script>
+</body>
+</html>
